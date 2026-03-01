@@ -1,0 +1,13 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+pydantic==2.9.2
+python-dotenv==1.0.1
+neo4j==5.25.0
+sentence-transformers==3.1.1
+transformers==4.45.2
+torch>=2.2.0
+streamlit==1.39.0
+ocrmypdf==16.4.3
+pypdf==5.0.1
+numpy==2.1.1
+scikit-learn==1.5.2

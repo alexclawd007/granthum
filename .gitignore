@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+node_modules/
+.DS_Store
+*.log
+data/raw/
+data/processed/
+.neo4j/
